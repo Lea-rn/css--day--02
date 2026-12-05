@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Bitcount:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* /// element {
+    proprety : value
+} */
+
+/* .abc {
+  color: red;
+  border: solid 10px blue;
+  margin: 20px auto;
+  width: 10%;
+} */
+
+.container {
+  text-align: center;
+  background-color: aqua;
+  border: solid 2px;
+  margin-top: 80px;
+  padding: 30px 80px 60px 10px;
+}
+
+body {
+  margin: 0px;
+  /* font-family: "Bitcount Grid Double", system-ui; */
+}
+
+.container-description {
+  color: red;
+}
+
+/* //// nested :: */
+
+div p {
+  color: purple;
+  font-size: 50px;
+}
+
+.container-description article h5 {
+  color: red;
+}
+
+button {
+  margin-left: 50px;
+  padding: 5px 15px;
+  cursor: pointer;
+  background-color: #b1b2ff;
+  /* border: transparent; */
+  border: none;
+  border-radius: 10px;
+  transition: 1s;
+}
+
+button:hover {
+  background-color: #8e90fe;
+  transform: scale(1.1, 1.1);
+}
+
+.description {
+  border: solid 2px red;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+  height: 200px;
+  overflow: scroll;
+}
